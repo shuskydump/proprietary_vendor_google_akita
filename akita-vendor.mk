@@ -2893,6 +2893,7 @@ PRODUCT_PACKAGES += \
     libtachyon_core \
     libtachyon_dsp_core \
     libtouchflow \
+    libtinycompress_vendor \
     libusf \
     libutils-default \
     libvendor.goodix.hardware.biometrics.fingerprint@2.1 \
